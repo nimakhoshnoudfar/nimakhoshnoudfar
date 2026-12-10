@@ -14,14 +14,14 @@ Python · Flask · SQLite
 
 ---
 
-## فارسی
+<h2 dir="rtl" align="right">فارسی</h2>
 
-پروژه‌های پایتون و برنامه‌های وب کوچک می‌سازم.
+<p dir="rtl" align="right">پروژه‌های پایتون و برنامه‌های وب کوچک می‌سازم.</p>
 
-### پروژهٔ شاخص
+<h3 dir="rtl" align="right">پروژهٔ شاخص</h3>
 
-**[LabManager](https://github.com/nimakhoshnoudfar/LabManager)** — نمونه‌ای آموزشی برای مدیریت آزمایشگاه با Python، Flask و SQLite؛ دارای رابط فارسی راست‌به‌چپ و مستندات انگلیسی و فارسی در بخش‌های جداگانه.
+<p dir="rtl" align="right"><strong><a href="https://github.com/nimakhoshnoudfar/LabManager">LabManager</a></strong> — نمونه‌ای آموزشی برای مدیریت آزمایشگاه با Python، Flask و SQLite؛ دارای رابط فارسی راست‌به‌چپ و مستندات انگلیسی و فارسی در بخش‌های جداگانه.</p>
 
-### فناوری‌ها
+<h3 dir="rtl" align="right">فناوری‌ها</h3>
 
-Python · Flask · SQLite
+<p dir="rtl" align="right"><span dir="ltr">Python · Flask · SQLite</span></p>
