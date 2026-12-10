@@ -4,7 +4,7 @@
 
 ### About Me
 
-I build practical Python projects and small web applications. I use Python, Flask, and SQLite, and focus on clear documentation and user-friendly Persian right-to-left interfaces.
+I have an academic background in biomedical engineering (bioelectricity) and an interest in medical technologies, laboratory systems, and software development. I’m developing my programming skills and exploring how software can support practical work in health and engineering.
 
 ### Featured project
 
@@ -20,7 +20,7 @@ Python · Flask · SQLite
 
 <h3 dir="rtl" align="right">دربارهٔ من</h3>
 
-<p dir="rtl" align="right">پروژه‌های کاربردی پایتون و برنامه‌های وب کوچک می‌سازم. در پروژه‌هایم از <span dir="ltr">Python</span>، <span dir="ltr">Flask</span> و <span dir="ltr">SQLite</span> استفاده می‌کنم و به مستندات روشن و رابط‌های فارسی راست‌به‌چپ اهمیت می‌دهم.</p>
+<p dir="rtl" align="right">زمینهٔ تحصیلی من مهندسی پزشکی، گرایش بیوالکتریک است و به فناوری‌های پزشکی، سامانه‌های آزمایشگاهی و توسعهٔ نرم‌افزار علاقه دارم. در حال تقویت مهارت‌های برنامه‌نویسی هستم و کاربرد نرم‌افزار در حوزه‌های سلامت و مهندسی را دنبال می‌کنم.</p>
 
 <h3 dir="rtl" align="right">پروژهٔ شاخص</h3>
 
