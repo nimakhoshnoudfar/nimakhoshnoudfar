@@ -1,16 +1,27 @@
-## Hi there 👋
+# Nima Khoshnoudfar
 
-<!--
-**nimakhoshnoudfar/nimakhoshnoudfar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## English
 
-Here are some ideas to get you started:
+I build practical Python projects and small web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured project
+
+**[LabManager](https://github.com/nimakhoshnoudfar/LabManager)** — an educational laboratory-management demo built with Python, Flask, and SQLite. It includes a Persian right-to-left interface and separate English and Persian documentation.
+
+### Technologies
+
+Python · Flask · SQLite
+
+---
+
+## فارسی
+
+پروژه‌های پایتون و برنامه‌های وب کوچک می‌سازم.
+
+### پروژهٔ شاخص
+
+**[LabManager](https://github.com/nimakhoshnoudfar/LabManager)** — نمونه‌ای آموزشی برای مدیریت آزمایشگاه با Python، Flask و SQLite؛ دارای رابط فارسی راست‌به‌چپ و مستندات انگلیسی و فارسی در بخش‌های جداگانه.
+
+### فناوری‌ها
+
+Python · Flask · SQLite
