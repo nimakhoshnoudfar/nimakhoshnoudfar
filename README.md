@@ -4,7 +4,7 @@
 
 ### About Me
 
-I enjoy learning by building practical Python projects and small web applications. I work with Python, Flask, and SQLite, and care about clear documentation and user-friendly Persian right-to-left interfaces.
+I build practical Python projects and small web applications. I use Python, Flask, and SQLite, and focus on clear documentation and user-friendly Persian right-to-left interfaces.
 
 ### Featured project
 
@@ -20,7 +20,7 @@ Python · Flask · SQLite
 
 <h3 dir="rtl" align="right">دربارهٔ من</h3>
 
-<p dir="rtl" align="right">به یادگیری از راه ساخت پروژه‌های کاربردی پایتون و برنامه‌های وب کوچک علاقه‌مندم. در پروژه‌هایم با <span dir="ltr">Python</span>، <span dir="ltr">Flask</span> و <span dir="ltr">SQLite</span> کار می‌کنم و به مستندات روشن و رابط‌های فارسی راست‌به‌چپ اهمیت می‌دهم.</p>
+<p dir="rtl" align="right">پروژه‌های کاربردی پایتون و برنامه‌های وب کوچک می‌سازم. در پروژه‌هایم از <span dir="ltr">Python</span>، <span dir="ltr">Flask</span> و <span dir="ltr">SQLite</span> استفاده می‌کنم و به مستندات روشن و رابط‌های فارسی راست‌به‌چپ اهمیت می‌دهم.</p>
 
 <h3 dir="rtl" align="right">پروژهٔ شاخص</h3>
 
