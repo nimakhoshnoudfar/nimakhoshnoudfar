@@ -1,31 +1,35 @@
-# Nima Khoshnoudfar
+## About Me
 
-## English
+I am a Biomedical Engineer with an academic background in Bioelectricity, focused on the intersection of medical technology, healthcare innovation, and software development.
 
-### About Me
+My areas of interest include:
 
-I have an academic background in biomedical engineering (bioelectricity) and an interest in medical technologies, laboratory systems, and software development. I’m developing my programming skills and exploring how software can support practical work in health and engineering.
+- Biomedical Engineering and Medical Technology
+- Medical Devices and Diagnostic Systems
+- Quality Management Systems (QMS) and ISO 13485
+- Healthcare Software Development and Python
+- Laboratory Information Systems
+- Research, Development, and Health Innovation
 
-### Featured project
+I am particularly interested in transforming biomedical and healthcare challenges into practical engineering solutions through software, research, and technology.
 
-**[LabManager](https://github.com/nimakhoshnoudfar/LabManager)** — an initial educational prototype for laboratory management, built with Python, Flask, and SQLite. It includes a Persian right-to-left interface and separate English and Persian documentation.
+## Featured Project
 
-### Technologies
-
-Python · Flask · SQLite
+**LabManager** — An open-source educational laboratory management project developed with Python, Flask, and SQLite. It demonstrates bilingual interfaces, role-based access control, audit logging, data validation, database recovery, and an optional local AI assistant.
 
 ---
 
-<h2 dir="rtl" align="right">فارسی</h2>
+## دربارهٔ من
 
-<h3 dir="rtl" align="right">دربارهٔ من</h3>
+من مهندس پزشکی با پیش‌زمینهٔ تحصیلی بیوالکتریک هستم و بر پیوند میان فناوری‌های پزشکی، نوآوری در سلامت و توسعهٔ نرم‌افزار تمرکز دارم.
 
-<p dir="rtl" align="right">زمینهٔ تحصیلی من مهندسی پزشکی، گرایش بیوالکتریک است و به فناوری‌های پزشکی، سامانه‌های آزمایشگاهی و توسعهٔ نرم‌افزار علاقه دارم. در حال تقویت مهارت‌های برنامه‌نویسی هستم و کاربرد نرم‌افزار در حوزه‌های سلامت و مهندسی را دنبال می‌کنم.</p>
+حوزه‌های مورد علاقه و فعالیت من:
 
-<h3 dir="rtl" align="right">پروژهٔ شاخص</h3>
+- مهندسی پزشکی و فناوری‌های سلامت
+- تجهیزات پزشکی و سامانه‌های تشخیصی
+- سیستم‌های مدیریت کیفیت (QMS) و استاندارد ISO 13485
+- توسعهٔ نرم‌افزارهای حوزهٔ سلامت با Python
+- سامانه‌های مدیریت اطلاعات آزمایشگاهی
+- پژوهش، توسعه و نوآوری در سلامت
 
-<p dir="rtl" align="right"><strong><a href="https://github.com/nimakhoshnoudfar/LabManager">LabManager</a></strong> — نمونهٔ اولیهٔ آموزشی برای مدیریت آزمایشگاه با <span dir="ltr">Python</span>، <span dir="ltr">Flask</span> و <span dir="ltr">SQLite</span>. این پروژه رابط فارسی راست‌به‌چپ و مستندات انگلیسی و فارسیِ جداگانه دارد.</p>
-
-<h3 dir="rtl" align="right">فناوری‌ها</h3>
-
-<p dir="rtl" align="right"><span dir="ltr">Python · Flask · SQLite</span></p>
+به تبدیل چالش‌های مهندسی پزشکی و حوزهٔ سلامت به راهکارهای کاربردی از طریق نرم‌افزار، پژوهش و فناوری علاقه‌مندم.
